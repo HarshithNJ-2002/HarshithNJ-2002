@@ -43,9 +43,9 @@
 </p>
 
 <p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=harshithnj&show_icons=true&locale=en&layout=compact" alt="harshithnj" />
+  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=HarshithNJ-2002&show_icons=true&locale=en&layout=compact" alt="Harshith N J" />
 </p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harshithnj&show_icons=true&locale=en" alt="harshithnj" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=HarshithNJ-2002&show_icons=true&locale=en" alt="Harshith N J" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=harshithnj" alt="harshithnj" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=HarshithNJ-2002" alt="Harshith N J" /></p>
